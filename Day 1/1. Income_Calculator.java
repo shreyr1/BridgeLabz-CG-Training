@@ -1,9 +1,9 @@
 import java.util.*;
 
-public class Question_1 {
+class Income_Calculator {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        double income = input.nextDouble();
+        Scanner sc = new Scanner(System.in);
+        double income = sc.nextDouble();
         double baseTax = 0;
         if (income > 300000) {
             baseTax += (Math.min(income, 700000) - 300000) * 0.05;
