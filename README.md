@@ -1,3 +1,26 @@
-# BridgeLabz-CG-Training
+# BridgeLabz CG Training
 
+Java practice exercises organized by day. Each exercise has a problem statement and a Java solution.
+
+## Day 1
+
+These exercises practice calculations, conditionals, date handling, and formatted output in Java.
+
+| Exercise | Topic | Input order |
+| --- | --- | --- |
+| 1. Income Calculator | Progressive tax, cess, and take-home income | Annual taxable income |
+| 2. Freight Calculation | Zone rates, heavy-load fee, hazard fee, and priority multiplier | Zone, weight, hazardous (Yes/No), priority (Yes/No) |
+| 3. Data Calculation | Next calendar date, including leap years and year rollover | Date as `dd-MM-yyyy` |
+| 4. Clock Angle | Smaller angle between clock hands | Hour, minute |
+
+## Day 2
+
+These exercises practice decision rules, formulas, conditional charges, and geometry in Java.
+
+| Exercise | Topic | Input order |
+| --- | --- | --- |
+| 5. Loan Screener | Loan decision from credit score, income, and debt ratio | Credit score, annual income, debt ratio |
+| 6. Quadratic Equation Roots | Discriminant, root type, and real roots | `a`, `b`, `c` |
+| 7. Charges Calculation | Hotel rate with season, weekend, and breakfast charges | Room type (`S`, `D`, or `U`), nights, peak season (Yes/No), weekend (Yes/No), breakfast (Yes/No) |
+| 8. Zone Overlap and Area | Rectangle overlap and overlapping area | `x1 y1 x2 y2 x3 y3 x4 y4` |
 
