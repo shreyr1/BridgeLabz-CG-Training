@@ -24,3 +24,14 @@ These exercises practice decision rules, formulas, conditional charges, and geom
 | 7. Charges Calculation | Hotel rate with season, weekend, and breakfast charges | Room type (`S`, `D`, or `U`), nights, peak season (Yes/No), weekend (Yes/No), breakfast (Yes/No) |
 | 8. Zone Overlap and Area | Rectangle overlap and overlapping area | `x1 y1 x2 y2 x3 y3 x4 y4` |
 
+## Day 3
+
+These exercises practice threshold-based decisions, bit flags, grading rules, and progressive billing.
+
+| Exercise | Topic | Input order |
+| --- | --- | --- |
+| 9. Operating Mode Selector | Choose a thermostat mode from season and room temperature | Season (`S` or `W`), temperature in C |
+| 10. Permission Checker | Check View, Edit, and Delete permission flags | Permission code |
+| 11. Marks Converter | Calculate percentage, 10-point score, and academic standing | Three subject marks |
+| 12. Water Bill | Progressive usage charge, conservation rebate, or high-usage levy | Usage in kL |
+
