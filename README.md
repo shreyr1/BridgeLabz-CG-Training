@@ -44,3 +44,13 @@ These exercises practice greedy breakdowns, time arithmetic with day rollover, a
 | 13. Exact Change | Break change into the fewest available notes and coins | Amount paid, ticket fare |
 | 14. Time and Day Computation | Add travel duration to a 24-hour time and calculate day offset | Departure hour, minute, travel duration in minutes |
 | 15. Urgency Tier | Calculate parcel priority points and assign a tier | Fragile (Yes/No), perishable (Yes/No), express (Yes/No), distance in km |
+
+## Day 5
+
+The question difficulty has been bumped up. These exercises focus on 3-by-3 matrix traversal, rotation, and row/column checks.
+
+| Exercise | Topic | Input order |
+| --- | --- | --- |
+| 1. Spiral Order | Visit a matrix clockwise from the outside inward | Nine grid values, row by row |
+| 2. Rotate and Print | Rotate a 3-by-3 matrix 90 degrees clockwise | Nine grid values, row by row |
+| 3. Saddle Point | Find a row minimum that is also a column maximum | Nine grid values, row by row |
