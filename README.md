@@ -35,3 +35,12 @@ These exercises practice threshold-based decisions, bit flags, grading rules, an
 | 11. Marks Converter | Calculate percentage, 10-point score, and academic standing | Three subject marks |
 | 12. Water Bill | Progressive usage charge, conservation rebate, or high-usage levy | Usage in kL |
 
+## Day 4
+
+These exercises practice greedy breakdowns, time arithmetic with day rollover, and tier assignment from conditional scores.
+
+| Exercise | Topic | Input order |
+| --- | --- | --- |
+| 13. Exact Change | Break change into the fewest available notes and coins | Amount paid, ticket fare |
+| 14. Time and Day Computation | Add travel duration to a 24-hour time and calculate day offset | Departure hour, minute, travel duration in minutes |
+| 15. Urgency Tier | Calculate parcel priority points and assign a tier | Fragile (Yes/No), perishable (Yes/No), express (Yes/No), distance in km |
