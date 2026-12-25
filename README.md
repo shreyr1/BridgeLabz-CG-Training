@@ -54,3 +54,13 @@ The question difficulty has been bumped up. These exercises focus on 3-by-3 matr
 | 1. Spiral Order | Visit a matrix clockwise from the outside inward | Nine grid values, row by row |
 | 2. Rotate and Print | Rotate a 3-by-3 matrix 90 degrees clockwise | Nine grid values, row by row |
 | 3. Saddle Point | Find a row minimum that is also a column maximum | Nine grid values, row by row |
+
+## Day 6
+
+These exercises build on array and matrix fundamentals with triangle construction, contiguous-subarray sums, and matrix updates.
+
+| Exercise | Topic | Input order |
+| --- | --- | --- |
+| 4. Pascal Number Rows | Build and print Pascal’s triangle | Number of rows |
+| 5. Largest Sum | Find the maximum sum of a contiguous run | Eight daily profit/loss values |
+| 6. Zero Out | Zero each row and column containing an original zero | Nine grid values, row by row |
