@@ -64,3 +64,12 @@ These exercises build on array and matrix fundamentals with triangle constructio
 | 4. Pascal Number Rows | Build and print Pascal’s triangle | Number of rows |
 | 5. Largest Sum | Find the maximum sum of a contiguous run | Eight daily profit/loss values |
 | 6. Zero Out | Zero each row and column containing an original zero | Nine grid values, row by row |
+
+## Day 7
+
+These exercises practice scanning arrays to find an optimal trade and a longest consecutive sequence.
+
+| Exercise | Topic | Input order |
+| --- | --- | --- |
+| 7. Maximum Profit | Find the best profit from one buy followed by a later sell | Six daily prices |
+| 8. Longest Sequence Length | Find the length of the longest consecutive integer run | Badge numbers on one line |
